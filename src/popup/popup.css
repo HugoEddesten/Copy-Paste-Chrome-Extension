@@ -1,0 +1,39 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --border-color: #cccccc;
+  --accent-color: #e2953c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #1e1e1e;
+    --text-color: #e8eaed;
+    --border-color: #444444;
+    --accent-color: #e2953c;
+  }
+}
+
+body {
+  width: 300px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+p {
+  padding-bottom: 6px;
+  border-bottom: solid 1px var(--text-color);
+}
+
+input[type="checkbox"] {
+  accent-color: var(--accent-color);
+}
+
+label {
+  display: flex;
+  flex-direction: row;
+  
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+}
